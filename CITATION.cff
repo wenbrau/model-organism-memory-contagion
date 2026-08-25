@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the blog post."
+title: "Misalignment Contagion via Memory Without an Attacker"
+authors:
+  - family-names: Brau
+    given-names: Wendy
+date-released: 2026-08-24
+url: "https://github.com/wendybrau/model-organism-memory-contagion"
+notes: "Work done as part of the BAISH-Bluedot August 2026 Technical AI Safety Projects Edition."
